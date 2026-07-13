@@ -1,0 +1,17 @@
+model:
+  provider: codebuddy
+  default: hy3
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
+
+# CodeBuddy provider — requires stream=true, model may take time reasoning
+providers:
+  codebuddy:
+    request_timeout_seconds: 1800
+    stale_timeout_seconds: 600
+    models:
+      hy3:
+        stale_timeout_seconds: 600
